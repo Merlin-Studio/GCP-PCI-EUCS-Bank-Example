@@ -10,4 +10,4 @@ iam.allowedPolicyMemberDomains:
   rules:
   - allow:
       values:
-      - is:acmebank.com
+      - is:${organization.customer_id}
