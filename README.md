@@ -13,7 +13,7 @@ This is a reference configuration for a GCP Landing Zone foundation for acmebank
 
 # acmebank - Configuration Documentation
 
-> **Generated:** 2026-11-29T03:59:27.089957Z
+> **Generated:** 2026-12-01T04:27:33.479583Z
 > **Profile:** Advanced
 > **Organization:** acmebank.com
 
@@ -313,7 +313,7 @@ Each stage runs as its own service account, created by `0-org-setup` in the auto
 
 | Setting | Value |
 |---------|-------|
-| Inbound Forwarding | Enabled |
+| Inbound Forwarding | Enabled (declared, **not generated**: no DNS policy or forwarding zone is built) |
 
 
 
